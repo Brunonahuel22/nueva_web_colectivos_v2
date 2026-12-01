@@ -1,0 +1,7514 @@
+{
+  "lunesAViernes": [
+    {
+      "nombre": "04:40",
+      "valor_salida": 4.6667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "fonda",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "05:35",
+      "valor_salida": 5.5833,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "fonda",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:05",
+      "valor_salida": 6.0833,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "b° la cancha",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:10",
+      "valor_salida": 6.1667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:10",
+      "valor_salida": 6.1667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 10 (luisiana)",
+        "colonia 4 (luisiana)",
+        "cochuchal",
+        "alderetes",
+        "autopista",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:25",
+      "valor_salida": 6.4167,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 5 de mayo",
+        "fortin",
+        "fonda",
+        "la florida",
+        "el talar",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:35",
+      "valor_salida": 6.5833,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "Fortin",
+        "b° la cancha",
+        "alderetes",
+        "Banda",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:50",
+      "valor_salida": 6.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:20",
+      "valor_salida": 7.3333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:20",
+      "valor_salida": 7.3333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:20",
+      "valor_salida": 7.3333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 3",
+        "colonia 4 (florida)",
+        "fonda",
+        "alderetes",
+        "autopista",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:40",
+      "valor_salida": 7.6667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "Esc Mayo",
+        "Colonia 5,4,3 y 2 Florida",
+        "Fortin",
+        "Alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:45",
+      "valor_salida": 7.75,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "fonda",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:50",
+      "valor_salida": 7.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "alderetes",
+        "autopista",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:20",
+      "valor_salida": 8.3333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "la marta",
+        "Cruce Mayo",
+        "Col 10",
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:45",
+      "valor_salida": 8.75,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "09:30",
+      "valor_salida": 9.5,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortin",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "09:30",
+      "valor_salida": 9.5,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (florida)",
+        "b° la cancha",
+        "Alderetes",
+        "autopista",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:40",
+      "valor_salida": 10.6667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "11:40",
+      "valor_salida": 11.6667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:20",
+      "valor_salida": 12.3333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "Fortin",
+        "colonia 4 (florida)",
+        "b° la cancha",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:35",
+      "valor_salida": 12.5833,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "Servicio hasta alderetes"
+      ]
+    },
+    {
+      "nombre": "12:40",
+      "valor_salida": 12.6667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "Esc Mayo",
+        "Colonia 5,4,3 y 2 Florida",
+        "fortin",
+        "Alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:45",
+      "valor_salida": 12.75,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "La marta",
+        "Plaza de mayo",
+        "Col 5 y 4 Florida",
+        "Col 10",
+        "Col 4",
+        "b° la cancha",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "13:15",
+      "valor_salida": 13.25,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "Plaza de mayo",
+        "b° la cancha",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "13:50",
+      "valor_salida": 13.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "b° la cancha",
+        "cochuchal",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "14:50",
+      "valor_salida": 14.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "autopista",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:47",
+      "valor_salida": 15.7833,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:50",
+      "valor_salida": 15.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "autopista",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "16:20",
+      "valor_salida": 16.3333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "La marta",
+        "Plaza de mayo",
+        "Col 5 y 4 Florida",
+        "Col 10",
+        "Col 4",
+        "b° la cancha",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "16:50",
+      "valor_salida": 16.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (florida)",
+        "colonia 3 y 2 ",
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "17:35",
+      "valor_salida": 17.5833,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "el talar",
+        "alternativa",
+        "Gobernador del campo",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "17:50",
+      "valor_salida": 17.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "18:10",
+      "valor_salida": 18.1667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "Col 4",
+        "b° la cancha",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "18:30",
+      "valor_salida": 18.5,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortin",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "19:00",
+      "valor_salida": 19,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "la marta",
+        "colonia 3 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "20:55",
+      "valor_salida": 20.9167,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "finca mayo 21:05",
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "autopista",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "05:25",
+      "valor_salida": 5.4167,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "autopista",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "06:20",
+      "valor_salida": 6.3333,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "alternativa",
+        "la florida",
+        "fonda",
+        "colonia 4 (luisiana)",
+        "col 10",
+        "colonia 4 (florida)",
+        "plaza mayo",
+        "La marta"
+      ]
+    },
+    {
+      "nombre": "06:25",
+      "valor_salida": 6.4167,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "fortín",
+        "colonia 2,3,4 y 5 florida",
+        "finca mayo",
+        "Escuela"
+      ]
+    },
+    {
+      "nombre": "07:15",
+      "valor_salida": 7.25,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "fonda",
+        "colonia 4 (luisiana)",
+        "colonia 10 (luisiana)",
+        "finca mayo",
+        "la marta"
+      ]
+    },
+    {
+      "nombre": "08:00",
+      "valor_salida": 8,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "autopista",
+        "alderetes",
+        "cochuchal",
+        "la florida",
+        "fonda",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "08:35",
+      "valor_salida": 8.5833,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "la florida",
+        "fortin"
+      ]
+    },
+    {
+      "nombre": "09:00",
+      "valor_salida": 9,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "autopista",
+        "alderetes",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "09:45",
+      "valor_salida": 9.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "10:45",
+      "valor_salida": 10.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "autopista",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "11:15",
+      "valor_salida": 11.25,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "autopista",
+        "el talar",
+        "la florida",
+        "b° la cancha",
+        "colonia 10 (luisiana)",
+        "la marta"
+      ]
+    },
+    {
+      "nombre": "11:40",
+      "valor_salida": 11.6667,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "finca mayo"
+      ]
+    },
+    {
+      "nombre": "12:10",
+      "valor_salida": 12.1667,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "Colegio Rivadavia",
+        "Escolar",
+        "colonia 4 (luisiana)",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "12:15",
+      "valor_salida": 12.25,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "alternativa",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "12:40",
+      "valor_salida": 12.6667,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "Cruz Papel (Alderetes)",
+        "Florida",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "12:45",
+      "valor_salida": 12.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "autopista",
+        "Alderetes",
+        "la florida",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "12:45",
+      "valor_salida": 12.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "Alderetes",
+        "el talar",
+        "esquina lastra",
+        "fortin",
+        "colonia 3 (Florida)"
+      ]
+    },
+    {
+      "nombre": "13:15",
+      "valor_salida": 13.25,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "cochuchal",
+        "la florida",
+        "esquina lastra",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "13:30",
+      "valor_salida": 13.5,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "Alternativa",
+        "florida",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "13:30",
+      "valor_salida": 13.5,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "autopista",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "b° la cancha",
+        "colonia 4 (luisiana)",
+        "finca mayo",
+        "la marta"
+      ]
+    },
+    {
+      "nombre": "14:00",
+      "valor_salida": 14,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "fortín",
+        "esquina lastra",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "14:50",
+      "valor_salida": 14.8333,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "15:50",
+      "valor_salida": 15.8333,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "fortín",
+        "colonia 4 (florida)"
+      ]
+    },
+    {
+      "nombre": "15:50",
+      "valor_salida": 15.8333,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "alternativa",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "16:50",
+      "valor_salida": 16.8333,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "Alternativa",
+        "la florida",
+        "Fonda",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "16:50",
+      "valor_salida": 16.8333,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "cochuchal",
+        "la florida",
+        "colonia 4 (luisiana)",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "17:45",
+      "valor_salida": 17.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "Alternativa",
+        "Ingreso x Col 4 Luisiana",
+        "b° la cancha",
+        "Florida"
+      ]
+    },
+    {
+      "nombre": "17:45",
+      "valor_salida": 17.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "Colegio Rivadavia",
+        "la florida",
+        "b° la cancha",
+        "colonia 3 (luisiana)",
+        "finca mayo",
+        "la marta"
+      ]
+    },
+    {
+      "nombre": "18:30",
+      "valor_salida": 18.5,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "comisaria 11",
+        "alternativa",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "19:00",
+      "valor_salida": 19.0,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "Alternativa",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "19:10",
+      "valor_salida": 19.1667,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "Chango Mas (Banda)",
+        "alderetes",
+        "Florida",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "19:45",
+      "valor_salida": 19.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "Alternativa",
+        "Florida",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "20:30",
+      "valor_salida": 20.5,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "21:00",
+      "valor_salida": 21,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "autopista",
+        "alderetes",
+        "b° la cancha",
+        "la florida",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "21:30",
+      "valor_salida": 21.5,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "alderetes",
+        "la florida",
+        "fortín",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "22:00",
+      "valor_salida": 22,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "alternativa",
+        "la florida",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "22:30",
+      "valor_salida": 22.5,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "autopista",
+        "la florida",
+        "fortín",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "23:30",
+      "valor_salida": 23.5,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "autopista",
+        "la florida",
+        "fortín",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "04:50",
+      "valor_salida": 4.8333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "05:50",
+      "valor_salida": 5.8333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:20",
+      "valor_salida": 6.3333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:30",
+      "valor_salida": 6.5,
+      "referencia": "idas posse",
+      "recorrido": [
+        "bosque",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:35",
+      "valor_salida": 6.5833,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila de la orilla",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:00",
+      "valor_salida": 7.0,
+      "referencia": "idas posse",
+      "recorrido": [
+        "Florida (especial escolar) hasta llona"
+      ]
+    },
+    {
+      "nombre": "07:03",
+      "valor_salida": 7.05,
+      "referencia": "idas posse",
+      "recorrido": [
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:08",
+      "valor_salida": 7.1333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "Plaza de Posse",
+        "fila de la orilla",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:20",
+      "valor_salida": 7.3333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:55",
+      "valor_salida": 7.9167,
+      "referencia": "idas posse",
+      "recorrido": [
+        "Fortin",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:10",
+      "valor_salida": 8.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "bosque",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:10",
+      "valor_salida": 8.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila de la orilla",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:20",
+      "valor_salida": 8.3333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "09:10",
+      "valor_salida": 9.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "09:10",
+      "valor_salida": 9.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila de la orilla",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "09:10",
+      "valor_salida": 9.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "09:50",
+      "valor_salida": 9.8333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:10",
+      "valor_salida": 10.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:20",
+      "valor_salida": 10.3333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:50",
+      "valor_salida": 10.8333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "11:20",
+      "valor_salida": 11.3333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "11:50",
+      "valor_salida": 11.8333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:40",
+      "valor_salida": 12.6667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "13:00",
+      "valor_salida": 13,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "13:20",
+      "valor_salida": 13.3333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "13:25",
+      "valor_salida": 13.4167,
+      "referencia": "idas posse",
+      "recorrido": [
+        "Fortin",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "13:50",
+      "valor_salida": 13.8333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "14:10",
+      "valor_salida": 14.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila de la orilla",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "14:55",
+      "valor_salida": 14.9167,
+      "referencia": "idas posse",
+      "recorrido": [
+        "bosque",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:55",
+      "valor_salida": 15.9167,
+      "referencia": "idas posse",
+      "recorrido": [
+        "Fortin",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "16:10",
+      "valor_salida": 16.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "16:50",
+      "valor_salida": 16.8333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "Fortin",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "17:00",
+      "valor_salida": 17,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila de la orilla",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "17:10",
+      "valor_salida": 17.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "17:50",
+      "valor_salida": 17.8333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "19:10",
+      "valor_salida": 19.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila de la orilla",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "05:25",
+      "valor_salida": 5.4167,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "fila de la orilla",
+        "esquina llona",
+        "w. posse",
+        "bosque"
+      ]
+    },
+    {
+      "nombre": "08:30",
+      "valor_salida": 8.5,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "fila del medio",
+        "w. posse",
+        "bosque",
+        "dispensario"
+      ]
+    },
+    {
+      "nombre": "12:15",
+      "valor_salida": 12.25,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "fila del medio",
+        "w. posse",
+        "bosque",
+        "dispensario"
+      ]
+    },
+    {
+      "nombre": "13:30",
+      "valor_salida": 13.5,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "fila del medio",
+        "w. posse",
+        "bosque",
+        "dispensario"
+      ]
+    },
+    {
+      "nombre": "15:30",
+      "valor_salida": 15.5,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "fila del medio",
+        "w. posse",
+        "bosque",
+        "dispensario"
+      ]
+    },
+    {
+      "nombre": "16:30",
+      "valor_salida": 16.5,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "fila del medio",
+        "w. posse",
+        "bosque"
+      ]
+    },
+    {
+      "nombre": "18:25",
+      "valor_salida": 18.4167,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "fila de la orilla",
+        "w. posse",
+        "dispensario"
+      ]
+    },
+    {
+      "nombre": "04:50",
+      "valor_salida": 4.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "05:50",
+      "valor_salida": 5.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:20",
+      "valor_salida": 6.3333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:50",
+      "valor_salida": 6.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "banda del río salí",
+        "San miguel de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:00",
+      "valor_salida": 7.0,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí"
+      ]
+    },
+    {
+      "nombre": "07:20",
+      "valor_salida": 7.3333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "B° la cancha",
+        "Florida x Posse",
+        "Tuc"
+      ]
+    },
+    {
+      "nombre": "07:55",
+      "valor_salida": 7.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "Fortín",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:20",
+      "valor_salida": 8.3333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "09:10",
+      "valor_salida": 9.1667,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "Tuc"
+      ]
+    },
+    {
+      "nombre": "09:50",
+      "valor_salida": 9.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:20",
+      "valor_salida": 10.3333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:50",
+      "valor_salida": 10.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "11:20",
+      "valor_salida": 11.3333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "11:50",
+      "valor_salida": 11.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:40",
+      "valor_salida": 12.6667,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "13:20",
+      "valor_salida": 13.3333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "B° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "13:25",
+      "valor_salida": 13.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "13:50",
+      "valor_salida": 13.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:55",
+      "valor_salida": 15.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "16:50",
+      "valor_salida": 16.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "17:50",
+      "valor_salida": 17.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "colegio croacia",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "19:30",
+      "valor_salida": 19.5,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "19:55",
+      "valor_salida": 19.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "Florida x Posse",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "20:20",
+      "valor_salida": 20.3333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "20:50",
+      "valor_salida": 20.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "21:20",
+      "valor_salida": 21.3333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "22:20",
+      "valor_salida": 22.3333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "23:20",
+      "valor_salida": 23.3333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "la florida",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "00:30",
+      "valor_salida": 0.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "06:00",
+      "valor_salida": 6,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "06:30",
+      "valor_salida": 6.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "07:00",
+      "valor_salida": 7,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "07:30",
+      "valor_salida": 7.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "08:15",
+      "valor_salida": 8.25,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "09:00",
+      "valor_salida": 9,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "09:30",
+      "valor_salida": 9.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "10:00",
+      "valor_salida": 10,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "10:30",
+      "valor_salida": 10.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "11:00",
+      "valor_salida": 11,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "11:10",
+      "valor_salida": 11.1667,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "Chango Mas (Banda)",
+        "Posse",
+        "Florida",
+        "Hasta Longo"
+      ]
+    },
+    {
+      "nombre": "11:15",
+      "valor_salida": 11.25,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "11:35",
+      "valor_salida": 11.5833,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "w. posse",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "11:45",
+      "valor_salida": 11.75,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "12:20",
+      "valor_salida": 12.3333,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "fila del medio",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "12:30",
+      "valor_salida": 12.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "13:00",
+      "valor_salida": 13,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "13:30",
+      "valor_salida": 13.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra"
+      ]
+    },
+    {
+      "nombre": "13:45",
+      "valor_salida": 13.75,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra"
+      ]
+    },
+    {
+      "nombre": "14:05",
+      "valor_salida": 14.0833,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "14:30",
+      "valor_salida": 14.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "w. posse",
+        "la florida",
+        "esquina lastra"
+      ]
+    },
+    {
+      "nombre": "15:00",
+      "valor_salida": 15,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "16:00",
+      "valor_salida": 16,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "17:00",
+      "valor_salida": 17,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "w. posse",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "17:30",
+      "valor_salida": 17.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "w. posse",
+        "la florida",
+        "Fortin"
+      ]
+    },
+    {
+      "nombre": "18:00",
+      "valor_salida": 18,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "18:30",
+      "valor_salida": 18.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "18:40",
+      "valor_salida": 18.6667,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "Chango Mas (Banda)",
+        "w. posse",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "19:10",
+      "valor_salida": 19.1667,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "w. posse",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "19:30",
+      "valor_salida": 19.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "19:40",
+      "valor_salida": 19.6667,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "Chango Mas (Banda)",
+        "w. posse",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "20:00",
+      "valor_salida": 20,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "20:30",
+      "valor_salida": 20.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "21:00",
+      "valor_salida": 21,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "21:30",
+      "valor_salida": 21.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "22:00",
+      "valor_salida": 22,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "22:30",
+      "valor_salida": 22.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "23:30",
+      "valor_salida": 23.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "esquina lastra",
+        "fortín",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "00:30",
+      "valor_salida": 0.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "05:20",
+      "valor_salida": 5.3333,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "Los Ralos",
+        "cruz alta",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:05",
+      "valor_salida": 6.0833,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "cruz alta",
+        "delfin gallo",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:20",
+      "valor_salida": 7.3333,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "cruz alta",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:10",
+      "valor_salida": 8.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "b° trigal",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:10",
+      "valor_salida": 12.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "colonia 9",
+        "cruz alta",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "14:15",
+      "valor_salida": 14.25,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "cruz alta",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "18:30",
+      "valor_salida": 18.5,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "colonia 9",
+        "cruz alta",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:50",
+      "valor_salida": 6.8333,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "cruz alta",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "10:45",
+      "valor_salida": 10.75,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "cruz alta",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "12:00",
+      "valor_salida": 12.0,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "cruz alta",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "11:35",
+      "valor_salida": 11.5833,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "13:15",
+      "valor_salida": 13.25,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "cruz alta",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "17:30",
+      "valor_salida": 17.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "cruz alta",
+        "colonia 9"
+      ]
+    },
+    {
+      "nombre": "20:00",
+      "valor_salida": 20,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "cruz alta",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "05:20",
+      "valor_salida": 5.3333,
+      "referencia": "idas cruz alta/ralos",
+      "recorrido": [
+        "los ralos",
+        "cruz alta",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:05",
+      "valor_salida": 6.0833,
+      "referencia": "idas cruz alta/ralos",
+      "recorrido": [
+        "san nicolas",
+        "colonia 9",
+        "cruz alta",
+        "delfin gallo",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:10",
+      "valor_salida": 8.1667,
+      "referencia": "idas cruz alta/ralos",
+      "recorrido": [
+        "los ralos",
+        "cruz alta",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:10",
+      "valor_salida": 12.1667,
+      "referencia": "idas cruz alta/ralos",
+      "recorrido": [
+        "los ralos",
+        "cruz alta",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "14:15",
+      "valor_salida": 14.25,
+      "referencia": "idas cruz alta/ralos",
+      "recorrido": [
+        "correo",
+        "los ralos",
+        "cruz alta",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "18:30",
+      "valor_salida": 18.5,
+      "referencia": "idas cruz alta/ralos",
+      "recorrido": [
+        "colonia 9",
+        "los ralos",
+        "cruz alta",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:50",
+      "valor_salida": 6.8333,
+      "referencia": "vueltas cruz alta/los ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "colonia media agua",
+        "cruz alta",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "10:45",
+      "valor_salida": 10.75,
+      "referencia": "vueltas cruz alta/los ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "colonia media agua",
+        "cruz alta",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "12:00",
+      "valor_salida": 12,
+      "referencia": "vueltas cruz alta/los ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "esquina llona",
+        "cevil pozo",
+        "colonia media agua",
+        "cruz alta",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "13:15",
+      "valor_salida": 13.25,
+      "referencia": "vueltas cruz alta/los ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "esquina llona",
+        "cevil pozo",
+        "colonia media agua",
+        "cruz alta",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "17:30",
+      "valor_salida": 17.5,
+      "referencia": "vueltas cruz alta/los ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "esquina llona",
+        "cevil pozo",
+        "colonia media agua",
+        "cruz alta",
+        "colonia 9"
+      ]
+    },
+    {
+      "nombre": "20:00",
+      "valor_salida": 20,
+      "referencia": "vueltas cruz alta/los ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "esquina llona",
+        "cevil pozo",
+        "colonia media agua",
+        "cruz alta"
+      ]
+    },
+    {
+      "nombre": "04:20",
+      "valor_salida": 4.3333,
+      "referencia": "idas 7 de abril",
+      "recorrido": [
+        "7 de abril",
+        "las cejas",
+        "esquina llona",
+        "cevil pozo",
+        "colonia media agua",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "11:30",
+      "valor_salida": 11.5,
+      "referencia": "idas 7 de abril",
+      "recorrido": [
+        "7 de abril",
+        "las cejas",
+        "esquina llona",
+        "cevil pozo",
+        "colonia media agua",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "16:20",
+      "valor_salida": 16.3333,
+      "referencia": "idas 7 de abril",
+      "recorrido": [
+        "7 de abril",
+        "las cejas",
+        "esquina llona",
+        "cevil pozo",
+        "colonia media agua",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:15",
+      "valor_salida": 6.25,
+      "referencia": "vueltas 7 DE abril",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "las cejas",
+        "7 de abril"
+      ]
+    },
+    {
+      "nombre": "12:30",
+      "valor_salida": 12.5,
+      "referencia": "vueltas 7 DE abril",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "las cejas",
+        "7 de abril"
+      ]
+    },
+    {
+      "nombre": "15:45",
+      "valor_salida": 15.75,
+      "referencia": "vueltas 7 DE abril",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "las cejas",
+        "7 de abril"
+      ]
+    },
+    {
+      "nombre": "05:00",
+      "valor_salida": 5,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "b° matienzo",
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:50",
+      "valor_salida": 7.8333,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:10",
+      "valor_salida": 12.1667,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:40",
+      "valor_salida": 15.6667,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "19:50",
+      "valor_salida": 19.8333,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:40",
+      "valor_salida": 10.6667,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "11:00",
+      "valor_salida": 11,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "piedrabuena"
+      ]
+    },
+    {
+      "nombre": "12:30",
+      "valor_salida": 12.5,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "14:30",
+      "valor_salida": 14.5,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "15:45",
+      "valor_salida": 15.75,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "18:30",
+      "valor_salida": 18.5,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "20:00",
+      "valor_salida": 20,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "22:00",
+      "valor_salida": 22,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    }
+  ],
+  "sabados": [
+    {
+      "nombre": "04:40",
+      "valor_salida": 4.6667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "fonda",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "05:45",
+      "valor_salida": 5.75,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "fonda",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "autopista",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:10",
+      "valor_salida": 6.1667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 10 (luisiana)",
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "cochuchal",
+        "alderetes",
+        "autopista",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:50",
+      "valor_salida": 6.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:20",
+      "valor_salida": 7.3333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "autopista",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:40",
+      "valor_salida": 7.6667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "finca mayo",
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:50",
+      "valor_salida": 7.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:45",
+      "valor_salida": 8.75,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "09:20",
+      "valor_salida": 9.3333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:40",
+      "valor_salida": 10.6667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "11:40",
+      "valor_salida": 11.6667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:40",
+      "valor_salida": 12.6667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "finca mayo",
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "13:15",
+      "valor_salida": 13.25,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "14:50",
+      "valor_salida": 14.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:47",
+      "valor_salida": 15.7833,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "Fortin",
+        "la florida",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:50",
+      "valor_salida": 15.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "autopista",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "16:45",
+      "valor_salida": 16.75,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "el talar",
+        "alternativa",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "16:50",
+      "valor_salida": 16.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (florida)",
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "17:50",
+      "valor_salida": 17.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "19:00",
+      "valor_salida": 19.0,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "la marta",
+        "Cruce Mayo",
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "20:55",
+      "valor_salida": 20.9167,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "finca mayo",
+        "colonia 10 (luisiana)",
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "autopista",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "05:25",
+      "valor_salida": 5.4167,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "autopista",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "06:20",
+      "valor_salida": 6.3333,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "alternativa",
+        "la florida",
+        "fonda",
+        "colonia 4 (luisiana)",
+        "colonia 10 (luisiana)",
+        "colonia 4 (florida)",
+        "plaza mayo",
+        "la marta"
+      ]
+    },
+    {
+      "nombre": "06:25",
+      "valor_salida": 6.4167,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "fortín",
+        "finca mayo"
+      ]
+    },
+    {
+      "nombre": "07:15",
+      "valor_salida": 7.25,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "08:00",
+      "valor_salida": 8,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "autopista",
+        "alderetes",
+        "cochuchal",
+        "la florida",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "08:35",
+      "valor_salida": 8.5833,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "09:00",
+      "valor_salida": 9,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "autopista",
+        "el talar",
+        "la florida",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "09:45",
+      "valor_salida": 9.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "10:45",
+      "valor_salida": 10.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "autopista",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "11:40",
+      "valor_salida": 11.6667,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "la florida",
+        "fortin",
+        "Colonia 5,4,3 y 2 Florida",
+        "finca mayo"
+      ]
+    },
+    {
+      "nombre": "12:20",
+      "valor_salida": 12.25,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "San miguel de tucumán",
+        "catalinas park",
+        "autopista",
+        "el talar",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "13:15",
+      "valor_salida": 13.25,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "cochuchal",
+        "la florida",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "13:30",
+      "valor_salida": 13.5,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "catalinas park",
+        "alternativa",
+        "el talar",
+        "la florida",
+        "b° la cancha",
+        "colonia 4 (luisiana)",
+        "finca mayo"
+      ]
+    },
+    {
+      "nombre": "14:00",
+      "valor_salida": 14,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "fortín",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "14:50",
+      "valor_salida": 14.8333,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "fortín",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "15:50",
+      "valor_salida": 15.8333,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "fortín",
+        "colonia 2,3 y 4 florida"
+      ]
+    },
+    {
+      "nombre": "16:50",
+      "valor_salida": 16.8333,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "cochuchal",
+        "colonia 4 (luisiana)",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "17:45",
+      "valor_salida": 17.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "b° la cancha",
+        "colonia 3 (luisiana)",
+        "la marta"
+      ]
+    },
+    {
+      "nombre": "18:00",
+      "valor_salida": 18.0,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "Alternativa",
+        "la florida",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "19:00",
+      "valor_salida": 19.0,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "alternativa",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "19:45",
+      "valor_salida": 19.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "fortín",
+        "colonia 2,3,4 y 5 florida",
+        "finca mayo"
+      ]
+    },
+    {
+      "nombre": "20:30",
+      "valor_salida": 20.5,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "21:00",
+      "valor_salida": 21,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "autopista",
+        "alderetes",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "21:30",
+      "valor_salida": 21.5,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "Coronel Suarez",
+        "alderetes",
+        "la florida",
+        "fortín",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "22:30",
+      "valor_salida": 22.5,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "comisaria 11",
+        "autopista",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "esquina lastra",
+        "fortín",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "04:50",
+      "valor_salida": 4.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "05:50",
+      "valor_salida": 5.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "06:25",
+      "valor_salida": 6.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "colonia 5 (florida)",
+        "fortín",
+        "fonda",
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "06:25",
+      "valor_salida": 6.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "07:25",
+      "valor_salida": 7.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "07:55",
+      "valor_salida": 7.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "08:25",
+      "valor_salida": 8.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "09:05",
+      "valor_salida": 9.0833,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "09:55",
+      "valor_salida": 9.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "10:25",
+      "valor_salida": 10.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "10:55",
+      "valor_salida": 10.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "11:25",
+      "valor_salida": 11.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "11:55",
+      "valor_salida": 11.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "12:40",
+      "valor_salida": 12.6667,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "13:25",
+      "valor_salida": 13.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "13:55",
+      "valor_salida": 13.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "15:00",
+      "valor_salida": 15.0,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "esquina lastra",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "15:55",
+      "valor_salida": 15.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "16:55",
+      "valor_salida": 16.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "17:55",
+      "valor_salida": 17.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "18:55",
+      "valor_salida": 18.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "19:25",
+      "valor_salida": 19.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "20:25",
+      "valor_salida": 20.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "20:55",
+      "valor_salida": 20.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "21:25",
+      "valor_salida": 21.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "22:25",
+      "valor_salida": 22.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "00:30",
+      "valor_salida": 0.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "06:00",
+      "valor_salida": 6.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "06:40",
+      "valor_salida": 6.6667,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "07:00",
+      "valor_salida": 7.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "07:30",
+      "valor_salida": 7.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "08:15",
+      "valor_salida": 8.25,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "09:00",
+      "valor_salida": 9.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "09:30",
+      "valor_salida": 9.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "10:00",
+      "valor_salida": 10.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "10:30",
+      "valor_salida": 10.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "11:00",
+      "valor_salida": 11.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "11:45",
+      "valor_salida": 11.75,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "12:30",
+      "valor_salida": 12.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "13:00",
+      "valor_salida": 13.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "13:45",
+      "valor_salida": 13.75,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "14:15",
+      "valor_salida": 14.25,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra"
+      ]
+    },
+    {
+      "nombre": "15:00",
+      "valor_salida": 15.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "15:30",
+      "valor_salida": 15.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "fila del medio",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "16:00",
+      "valor_salida": 16.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "17:00",
+      "valor_salida": 17.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "18:00",
+      "valor_salida": 18.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "18:30",
+      "valor_salida": 18.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "19:30",
+      "valor_salida": 19.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "20:00",
+      "valor_salida": 20.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "20:30",
+      "valor_salida": 20.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "21:00",
+      "valor_salida": 21.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "fila del medio",
+        "w. posse",
+        "el paraíso",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "21:30",
+      "valor_salida": 21.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "22:00",
+      "valor_salida": 22.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "22:30",
+      "valor_salida": 22.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "23:30",
+      "valor_salida": 23.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra",
+        "fortín",
+        "fonda",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "06:05",
+      "valor_salida": 6.0833,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:05",
+      "valor_salida": 7.0833,
+      "referencia": "idas posse",
+      "recorrido": [
+        "bosque",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán",
+        "no esta"
+      ]
+    },
+    {
+      "nombre": "08:10",
+      "valor_salida": 8.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila de la orilla",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán",
+        "no esta"
+      ]
+    },
+    {
+      "nombre": "08:10",
+      "valor_salida": 8.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "bosque",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:10",
+      "valor_salida": 10.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "13:00",
+      "valor_salida": 13,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:05",
+      "valor_salida": 15.0833,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila de la orilla",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán",
+        "no esta"
+      ]
+    },
+    {
+      "nombre": "16:10",
+      "valor_salida": 16.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "17:10",
+      "valor_salida": 17.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila del medio",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "18:10",
+      "valor_salida": 18.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila de la orilla",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "05:25",
+      "valor_salida": 5.4167,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "fila de la orilla",
+        "w. posse",
+        "bosque",
+        "dispensario"
+      ]
+    },
+    {
+      "nombre": "08:30",
+      "valor_salida": 8.5,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "fila del medio",
+        "w. posse",
+        "bosque"
+      ]
+    },
+    {
+      "nombre": "11:40",
+      "valor_salida": 11.6667,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "fila de la orilla",
+        "w. posse",
+        "dispensario"
+      ]
+    },
+    {
+      "nombre": "13:30",
+      "valor_salida": 13.5,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "fila del medio",
+        "w. posse",
+        "bosque"
+      ]
+    },
+    {
+      "nombre": "16:30",
+      "valor_salida": 16.5,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "fila del medio",
+        "w. posse",
+        "bosque"
+      ]
+    },
+    {
+      "nombre": "17:30",
+      "valor_salida": 17.5,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "fila de la orilla",
+        "w. posse",
+        "dispensario"
+      ]
+    },
+    {
+      "nombre": "23:30",
+      "valor_salida": 23.5,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "fila de la orilla",
+        "w. posse",
+        "dispensario"
+      ]
+    },
+    {
+      "nombre": "04:40",
+      "valor_salida": 4.6667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "villa tercera",
+        "esquina llona",
+        "plaza de la pila",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "05:25",
+      "valor_salida": 5.4167,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "finca mayo",
+        "b° trigal",
+        "Infiernillo (trasbordo)"
+      ]
+    },
+    {
+      "nombre": "05:30",
+      "valor_salida": 5.5,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "villa tercera",
+        "los ralos",
+        "(trasbordo)"
+      ]
+    },
+    {
+      "nombre": "05:55",
+      "valor_salida": 5.9167,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "villa tercera",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:25",
+      "valor_salida": 6.4167,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "b° trigal",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:50",
+      "valor_salida": 6.8333,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:30",
+      "valor_salida": 7.5,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "lolita sur",
+        "lolita norte",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:30",
+      "valor_salida": 7.5,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:10",
+      "valor_salida": 8.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:20",
+      "valor_salida": 8.3333,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:25",
+      "valor_salida": 8.4167,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "09:25",
+      "valor_salida": 9.4167,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "09:30",
+      "valor_salida": 9.5,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:20",
+      "valor_salida": 10.3333,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "villa tercera",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        " s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "11:10",
+      "valor_salida": 11.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:15",
+      "valor_salida": 12.25,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:40",
+      "valor_salida": 12.6667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "lolita sur",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:50",
+      "valor_salida": 12.8333,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "13:10",
+      "valor_salida": 13.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "14:10",
+      "valor_salida": 14.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "villa tercera",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:00",
+      "valor_salida": 15,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "lolita sur",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:30",
+      "valor_salida": 15.5,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "villa tercera",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        " s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "16:25",
+      "valor_salida": 16.4167,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "villa tercera",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "16:30",
+      "valor_salida": 16.5,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "finca mayo",
+        "los ralos",
+        "villa tercera",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "17:15",
+      "valor_salida": 17.25,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "17:20",
+      "valor_salida": 17.3333,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "18:15",
+      "valor_salida": 18.25,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "villa tercera",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        " s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "19:00",
+      "valor_salida": 19,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "20:00",
+      "valor_salida": 20,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "lolita sur",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "21:10",
+      "valor_salida": 21.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "21:30",
+      "valor_salida": 21.5,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "22:20",
+      "valor_salida": 22.3333,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:00",
+      "valor_salida": 6,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "07:00",
+      "valor_salida": 7,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "alabama"
+      ]
+    },
+    {
+      "nombre": "07:50",
+      "valor_salida": 7.8333,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "08:30",
+      "valor_salida": 8.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "09:30",
+      "valor_salida": 9.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "10:00",
+      "valor_salida": 10,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "alabama"
+      ]
+    },
+    {
+      "nombre": "11:00",
+      "valor_salida": 11,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "Cruce"
+      ]
+    },
+    {
+      "nombre": "11:50",
+      "valor_salida": 11.8333,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "12:10",
+      "valor_salida": 12.1667,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "alabama"
+      ]
+    },
+    {
+      "nombre": "12:30",
+      "valor_salida": 12.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "13:00",
+      "valor_salida": 13,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "13:30",
+      "valor_salida": 13.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera",
+        "Lolita"
+      ]
+    },
+    {
+      "nombre": "14:00",
+      "valor_salida": 14,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "lolita sur"
+      ]
+    },
+    {
+      "nombre": "14:30",
+      "valor_salida": 14.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "15:15",
+      "valor_salida": 15.25,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "15:30",
+      "valor_salida": 15.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo"
+      ]
+    },
+    {
+      "nombre": "16:00",
+      "valor_salida": 16,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "16:15",
+      "valor_salida": 16.25,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "alabama"
+      ]
+    },
+    {
+      "nombre": "17:10",
+      "valor_salida": 17.1667,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "18:00",
+      "valor_salida": 18,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "alabama"
+      ]
+    },
+    {
+      "nombre": "18:00",
+      "valor_salida": 18,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "18:30",
+      "valor_salida": 18.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "19:00",
+      "valor_salida": 19,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "lolita sur"
+      ]
+    },
+    {
+      "nombre": "19:30",
+      "valor_salida": 19.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "20:20",
+      "valor_salida": 20.3333,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "20:30",
+      "valor_salida": 20.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "alabama"
+      ]
+    },
+    {
+      "nombre": "21:00",
+      "valor_salida": 21,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "21:30",
+      "valor_salida": 21.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "22:00",
+      "valor_salida": 22,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "22:30",
+      "valor_salida": 22.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "23:30",
+      "valor_salida": 23.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "05:30",
+      "valor_salida": 5.5,
+      "referencia": "idas ralos/cruz alta",
+      "recorrido": [
+        "los ralos",
+        "cruz alta",
+        "esquina llona",
+        "cevil pozo",
+        "colonia media agua",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:15",
+      "valor_salida": 7.25,
+      "referencia": "idas ralos/cruz alta",
+      "recorrido": [
+        "los ralos",
+        "cruz alta",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "11:50",
+      "valor_salida": 11.8333,
+      "referencia": "idas ralos/cruz alta",
+      "recorrido": [
+        "los ralos",
+        "cruz alta",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "14:15",
+      "valor_salida": 14.25,
+      "referencia": "idas ralos/cruz alta",
+      "recorrido": [
+        "los ralos",
+        "cruz alta",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:45",
+      "valor_salida": 10.75,
+      "referencia": "vueltas cruz alta/ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "esquina llona",
+        "cevil pozo",
+        "colonia media agua",
+        "cruz alta",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "13:15",
+      "valor_salida": 13.25,
+      "referencia": "vueltas cruz alta/ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "esquina llona",
+        "cevil pozo",
+        "colonia media agua",
+        "cruz alta",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "19:30",
+      "valor_salida": 19.5,
+      "referencia": "vueltas cruz alta/ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "esquina llona",
+        "cevil pozo",
+        "colonia media agua",
+        "cruz alta",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "06:00",
+      "valor_salida": 6,
+      "referencia": "idas 7 DE abril",
+      "recorrido": [
+        "7 de abril",
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:45",
+      "valor_salida": 15.75,
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "7 de abril"
+      ]
+    },
+    {
+      "nombre": "06:25",
+      "valor_salida": 6.4167,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "07:50",
+      "valor_salida": 7.8333,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:00",
+      "valor_salida": 12,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos",
+        "(trasbordo)"
+      ]
+    },
+    {
+      "nombre": "15:50",
+      "valor_salida": 15.8333,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "19:50",
+      "valor_salida": 19.8333,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:30",
+      "valor_salida": 6.5,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "10:40",
+      "valor_salida": 10.6667,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "lolita sur",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "14:30",
+      "valor_salida": 14.5,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "villa tercera",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "18:30",
+      "valor_salida": 18.5,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "20:00",
+      "valor_salida": 20,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    }
+  ],
+  "domingos": [
+    {
+      "nombre": "07:40",
+      "valor_salida": 7.6667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "finca mayo",
+        "fortín",
+        "esquina lastra",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "10:30",
+      "valor_salida": 10.5,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "Colonia 2 (florida)",
+        "fortín",
+        "esquina lastra",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "12:40",
+      "valor_salida": 12.6667,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "finca mayo",
+        "fortín",
+        "esquina lastra",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "14:45",
+      "valor_salida": 14.75,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "15:50",
+      "valor_salida": 15.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "16:50",
+      "valor_salida": 16.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "colonia 4 (florida)",
+        "fortín",
+        "esquina lastra",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "17:50",
+      "valor_salida": 17.8333,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "b° la cancha",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "19:00",
+      "valor_salida": 19.0,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "finca mayo",
+        "colonia 3 (luisiana)",
+        "b° la cancha",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "20:55",
+      "valor_salida": 20.9167,
+      "referencia": "idas florida/alderetes-alternativa",
+      "recorrido": [
+        "finca mayo",
+        "colonia 10 (luisiana)",
+        "colonia 4 (luisiana)",
+        "b° la cancha",
+        "la florida",
+        "el talar",
+        "alderetes",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:40",
+      "valor_salida": 6.6667,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "la florida",
+        "finca mayo"
+      ]
+    },
+    {
+      "nombre": "09:45",
+      "valor_salida": 9.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "esquina lastra",
+        "fortín",
+        "Colonia 2 (florida)"
+      ]
+    },
+    {
+      "nombre": "11:40",
+      "valor_salida": 11.6667,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "alderetes",
+        "cochuchal",
+        "finca mayo"
+      ]
+    },
+    {
+      "nombre": "14:00",
+      "valor_salida": 14.0,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "14:50",
+      "valor_salida": 14.8333,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "16:00",
+      "valor_salida": 16.0,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "esquina lastra",
+        "fortín",
+        "colonia 4 (florida)"
+      ]
+    },
+    {
+      "nombre": "17:45",
+      "valor_salida": 17.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "colonia 3 (luisiana)",
+        "finca mayo"
+      ]
+    },
+    {
+      "nombre": "19:45",
+      "valor_salida": 19.75,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "finca mayo"
+      ]
+    },
+    {
+      "nombre": "21:00",
+      "valor_salida": 21.0,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "alderetes",
+        "el talar",
+        "fortín",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "22:30",
+      "valor_salida": 22.5,
+      "referencia": "vueltas florida/alderetes-alternativa",
+      "recorrido": [
+        "terminal",
+        "comisaria 11",
+        "autopista",
+        "alderetes",
+        "el talar",
+        "esquina lastra",
+        "fortín",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "04:50",
+      "valor_salida": 4.8333,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "05:55",
+      "valor_salida": 5.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "06:55",
+      "valor_salida": 6.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "07:55",
+      "valor_salida": 7.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "08:55",
+      "valor_salida": 8.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "09:55",
+      "valor_salida": 9.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "10:55",
+      "valor_salida": 10.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "11:55",
+      "valor_salida": 11.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "13:00",
+      "valor_salida": 13.0,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "esquina lastra",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "13:55",
+      "valor_salida": 13.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "15:00",
+      "valor_salida": 15.0,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "esquina lastra",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "15:55",
+      "valor_salida": 15.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "16:55",
+      "valor_salida": 16.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "17:55",
+      "valor_salida": 17.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "18:55",
+      "valor_salida": 18.9167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "19:25",
+      "valor_salida": 19.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "fortín",
+        "esquina lastra",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "20:25",
+      "valor_salida": 20.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "21:00",
+      "valor_salida": 21.0,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "21:25",
+      "valor_salida": 21.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "22:25",
+      "valor_salida": 22.4167,
+      "referencia": "idas florida/posse",
+      "recorrido": [
+        "b° la cancha",
+        "el paraíso",
+        "w. posse",
+        "esquina llona",
+        "cevil pozo",
+        "banda del río salí",
+        "terminal"
+      ]
+    },
+    {
+      "nombre": "06:00",
+      "valor_salida": 6.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "07:00",
+      "valor_salida": 7.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "08:00",
+      "valor_salida": 8.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "09:00",
+      "valor_salida": 9.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "10:00",
+      "valor_salida": 10.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "11:00",
+      "valor_salida": 11.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "12:00",
+      "valor_salida": 12.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra"
+      ]
+    },
+    {
+      "nombre": "13:00",
+      "valor_salida": 13.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "14:15",
+      "valor_salida": 14.25,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra"
+      ]
+    },
+    {
+      "nombre": "15:00",
+      "valor_salida": 15.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "16:00",
+      "valor_salida": 16.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "17:00",
+      "valor_salida": 17.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "18:00",
+      "valor_salida": 18.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "18:30",
+      "valor_salida": 18.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "esquina lastra",
+        "fortín"
+      ]
+    },
+    {
+      "nombre": "19:30",
+      "valor_salida": 19.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "20:00",
+      "valor_salida": 20.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "20:30",
+      "valor_salida": 20.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "21:30",
+      "valor_salida": 21.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "22:00",
+      "valor_salida": 22.0,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha",
+        "colonia 4 (luisiana)"
+      ]
+    },
+    {
+      "nombre": "22:30",
+      "valor_salida": 22.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "23:30",
+      "valor_salida": 23.5,
+      "referencia": "vueltas florida/posse",
+      "recorrido": [
+        "terminal",
+        "banda del río salí",
+        "cevil pozo",
+        "esquina llona",
+        "w. posse",
+        "el paraíso",
+        "b° la cancha"
+      ]
+    },
+    {
+      "nombre": "06:08",
+      "valor_salida": 6.1333,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila de la orilla",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "09:10",
+      "valor_salida": 9.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila de la orilla",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:10",
+      "valor_salida": 10.1667,
+      "referencia": "idas posse",
+      "recorrido": [
+        "dispensario",
+        "w. posse",
+        "fila de la orilla",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:00",
+      "valor_salida": 12,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "fila de la orilla",
+        "w. posse"
+      ]
+    },
+    {
+      "nombre": "21:15",
+      "valor_salida": 21.25,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "fila de la orilla",
+        "w. posse"
+      ]
+    },
+    {
+      "nombre": "20:20",
+      "valor_salida": 20.3333,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "fila del medio",
+        "w. posse"
+      ]
+    },
+    {
+      "nombre": "21:15",
+      "valor_salida": 21.25,
+      "referencia": "vueltas posse",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "fila de la orilla",
+        "w. posse"
+      ]
+    },
+    {
+      "nombre": "05:00",
+      "valor_salida": 5,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "05:30",
+      "valor_salida": 5.5,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "villa tercera",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "07:00",
+      "valor_salida": 7,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "08:10",
+      "valor_salida": 8.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "09:25",
+      "valor_salida": 9.4167,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "10:30",
+      "valor_salida": 10.5,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "11:10",
+      "valor_salida": 11.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:15",
+      "valor_salida": 12.25,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "Cruce",
+        "finca mayo",
+        "los ralos",
+        "transbordo"
+      ]
+    },
+    {
+      "nombre": "13:10",
+      "valor_salida": 13.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "14:10",
+      "valor_salida": 14.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "villa tercera",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        " s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:25",
+      "valor_salida": 15.4167,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "villa tercera",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        " s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "16:25",
+      "valor_salida": 16.4167,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "villa tercera",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        " s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "17:15",
+      "valor_salida": 17.25,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "17:15",
+      "valor_salida": 17.25,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "18:10",
+      "valor_salida": 18.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "villa tercera",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        " s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "19:00",
+      "valor_salida": 19,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "20:00",
+      "valor_salida": 20,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "lolita sur",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "21:10",
+      "valor_salida": 21.1667,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "21:30",
+      "valor_salida": 21.5,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "alabama",
+        "finca mayo",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "22:20",
+      "valor_salida": 22.3333,
+      "referencia": "idas ralos",
+      "recorrido": [
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:00",
+      "valor_salida": 6,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "07:00",
+      "valor_salida": 7,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "alabama"
+      ]
+    },
+    {
+      "nombre": "08:30",
+      "valor_salida": 8.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "09:30",
+      "valor_salida": 9.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "10:00",
+      "valor_salida": 10,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "alabama"
+      ]
+    },
+    {
+      "nombre": "11:00",
+      "valor_salida": 11,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "Cruce"
+      ]
+    },
+    {
+      "nombre": "12:10",
+      "valor_salida": 12.1667,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "alabama"
+      ]
+    },
+    {
+      "nombre": "13:00",
+      "valor_salida": 13,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "15:30",
+      "valor_salida": 15.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos"
+      ]
+    },
+    {
+      "nombre": "16:15",
+      "valor_salida": 16.25,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "alabama"
+      ]
+    },
+    {
+      "nombre": "17:10",
+      "valor_salida": 17.1667,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "18:00",
+      "valor_salida": 18,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo",
+        "alabama"
+      ]
+    },
+    {
+      "nombre": "19:00",
+      "valor_salida": 19,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "lolita sur"
+      ]
+    },
+    {
+      "nombre": "20:30",
+      "valor_salida": 20.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "finca mayo"
+      ]
+    },
+    {
+      "nombre": "21:30",
+      "valor_salida": 21.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "22:30",
+      "valor_salida": 22.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "23:30",
+      "valor_salida": 23.5,
+      "referencia": "vueltas ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "villa tercera"
+      ]
+    },
+    {
+      "nombre": "20:00",
+      "valor_salida": 20,
+      "referencia": "vueltas cruz alta/ralos",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "los ralos",
+        "cruz alta"
+      ]
+    },
+    {
+      "nombre": "07:55",
+      "valor_salida": 7.9167,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "12:00",
+      "valor_salida": 12,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "15:50",
+      "valor_salida": 15.8333,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "19:50",
+      "valor_salida": 19.8333,
+      "referencia": "idas las cejas",
+      "recorrido": [
+        "las cejas",
+        "los ralos",
+        "esquina llona",
+        "colonia media agua",
+        "cevil pozo",
+        "banda del río salí",
+        "s. m. de tucumán"
+      ]
+    },
+    {
+      "nombre": "06:30",
+      "valor_salida": 6.5,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "10:30",
+      "valor_salida": 10.5,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "14:00",
+      "valor_salida": 14,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "18:30",
+      "valor_salida": 18.5,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    },
+    {
+      "nombre": "20:30",
+      "valor_salida": 20.5,
+      "referencia": "vueltas las cejas",
+      "recorrido": [
+        "s. m. de tucumán",
+        "banda del río salí",
+        "cevil pozo",
+        "colonia media agua",
+        "esquina llona",
+        "los ralos",
+        "las cejas"
+      ]
+    }
+  ]
+}
