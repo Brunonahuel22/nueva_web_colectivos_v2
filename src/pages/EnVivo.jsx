@@ -20,27 +20,44 @@ export default function EnVivo() {
   const ahora = useAhora(5000);
   const [elegido, setElegido] = useState(null);
 
-  const { delaLinea, sinRecorrido } = useMemo(() => {
-    if (!coches || !linea) return { delaLinea: [], sinRecorrido: 0 };
-    const enServicio = coches.filter((c) => c.en_servicio === 1 && c.latitud && c.longitud);
+  const todos = linea ? linea.palabras === null : false;
+
+  const { visibles, sinRecorrido } = useMemo(() => {
+    if (!coches || !linea) return { visibles: [], sinRecorrido: 0 };
+
+    // Coches que andan: en servicio. En "Todos" sumamos también los que se están
+    // moviendo con posición reciente aunque la API los marque fuera de servicio.
+    const activos = coches.filter(
+      (c) =>
+        c.latitud &&
+        c.longitud &&
+        (c.en_servicio === 1 || (todos && c.en_marcha === 1 && c.antiguedad_posicion_s <= 180))
+    );
+
+    const lista = todos
+      ? activos
+      : activos.filter(
+          (c) => c.recorrido_publico && linea.palabras.some((p) => normalizar(c.recorrido_publico).includes(p))
+        );
+
     return {
-      delaLinea: enServicio.filter(
-        (c) => c.recorrido_publico && linea.palabras.some((p) => normalizar(c.recorrido_publico).includes(p))
-      ),
-      sinRecorrido: enServicio.filter((c) => !c.recorrido_publico).length,
+      visibles: [...lista].sort((a, b) => b.en_marcha - a.en_marcha || a.numero_interno - b.numero_interno),
+      sinRecorrido: activos.filter((c) => !c.recorrido_publico).length,
     };
-  }, [coches, linea]);
+  }, [coches, linea, todos]);
 
   if (!linea) return <Navigate to="/" replace />;
 
-  const seleccionado = delaLinea.some((c) => c.coche_id === elegido) ? elegido : null;
+  const seleccionado = visibles.some((c) => c.coche_id === elegido) ? elegido : null;
   const segundos = actualizado ? Math.max(0, Math.round((ahora - actualizado) / 1000)) : null;
+  const leyenda = todos ? ["haciaSM", "desdeSM", "desconocido"] : ["haciaSM", "desdeSM"];
 
   return (
     <div>
       <h1 className="titulo">{linea.nombre} en vivo</h1>
       <p className="subtitulo">
         {segundos === null ? "Cargando…" : `Actualizado hace ${segundos} s`} · se actualiza cada 15 s
+        {coches && ` · ${visibles.length} ${visibles.length === 1 ? "coche" : "coches"}`}
       </p>
       {error && <p className="aviso aviso--error">No se pudo actualizar: {error}</p>}
 
@@ -49,28 +66,38 @@ export default function EnVivo() {
       />
 
       <div className="leyenda">
-        {["haciaSM", "desdeSM"].map((s) => (
+        {leyenda.map((s) => (
           <span key={s}>
-            <i style={{ background: SENTIDOS[s].color }} /> {SENTIDOS[s].texto}
+            <i style={{ background: SENTIDOS[s].color }} />{" "}
+            {s === "desconocido" && todos ? "Sin recorrido asignado" : SENTIDOS[s].texto}
           </span>
         ))}
       </div>
 
-      <MapaVivo key={linea.id} coches={delaLinea} seleccionado={seleccionado} onSeleccionar={setElegido} />
+      <MapaVivo key={linea.id} coches={visibles} seleccionado={seleccionado} onSeleccionar={setElegido} />
 
-      {coches && delaLinea.length === 0 && (
-        <p className="vacio">Ahora no hay coches de {linea.nombre} con recorrido asignado.</p>
+      {coches && visibles.length === 0 && (
+        <p className="vacio">
+          {todos
+            ? "Ahora no hay coches en servicio."
+            : `Ahora no hay coches de ${linea.nombre} con recorrido asignado.`}
+        </p>
       )}
       {coches && (
         <p className="nota">
-          La línea de color muestra por dónde fue pasando cada coche desde que abriste la página.
-          Solo se muestran coches en servicio con recorrido informado.
-          {sinRecorrido > 0 && ` Hay ${sinRecorrido} en servicio sin recorrido asignado que no se pueden ubicar en una línea.`}
+          La línea de color muestra por dónde fue pasando cada coche desde que abriste la página.{" "}
+          {todos
+            ? "Incluye los coches en servicio y los que se están moviendo aunque figuren fuera de servicio. Los grises no tienen recorrido asignado, por eso no se sabe su línea ni su sentido."
+            : `Solo se muestran coches en servicio con recorrido informado.${
+                sinRecorrido > 0
+                  ? ` Hay ${sinRecorrido} en servicio sin recorrido asignado que no se pueden ubicar en una línea (se ven en “Todos en vivo”).`
+                  : ""
+              }`}
         </p>
       )}
 
       <ul className="coches">
-        {delaLinea.map((c) => {
+        {visibles.map((c) => {
           const sentido = SENTIDOS[sentidoDe(c)];
           return (
             <li key={c.coche_id}>
@@ -83,8 +110,8 @@ export default function EnVivo() {
                 <strong>
                   Interno {c.numero_interno} · {c.detenido ? "Detenido" : `${c.velocidad_kmh} km/h`}
                 </strong>
-                <span>{sentido.texto}</span>
-                <span>{c.recorrido_publico}</span>
+                <span>{c.recorrido_publico ?? "Sin recorrido asignado"}</span>
+                {c.recorrido_publico && <span>{sentido.texto}</span>}
                 <small>
                   Último punto: {c.ultima_localidad ?? "—"}
                   {c.viaje_sale_en && ` · Salió ${c.viaje_sale_en.slice(11, 16)}`}
