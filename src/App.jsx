@@ -4,6 +4,7 @@ import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
 import Inicio from "./pages/Inicio.jsx";
 import Horarios from "./pages/Horarios.jsx";
+import EnVivo from "./pages/EnVivo.jsx";
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
           <Routes>
             <Route path="/" element={<Inicio />} />
             <Route path="/horarios/:rutaId" element={<Horarios />} />
+            <Route path="/en-vivo/:lineaId" element={<EnVivo />} />
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
         </main>

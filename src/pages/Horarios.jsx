@@ -2,10 +2,11 @@ import { useMemo, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import horarios from "../data/horarios.json";
 import { LINEAS, RUTAS } from "../data/rutas";
-import { DIAS, minutosDelDia } from "../utils/tiempo";
+import { DIAS, formatDuracion, minutosDelDia } from "../utils/tiempo";
 import useAhora from "../hooks/useAhora";
 import { useModoDia } from "../context/ModoDia.jsx";
 import DetalleSalida from "../components/DetalleSalida.jsx";
+import BotonWhatsApp from "../components/BotonWhatsApp.jsx";
 
 export default function Horarios() {
   const { rutaId } = useParams();
@@ -36,6 +37,16 @@ export default function Horarios() {
 
   const otraRuta = RUTAS.find((r) => r.linea === ruta.linea && r.sentido !== ruta.sentido);
 
+  const proximo = idxProximo >= 0 ? salidas[idxProximo] : null;
+  const diffProximo = proximo ? proximo.min - ahoraMin : 0;
+  const textoWhatsApp = [
+    `🚌 ${ruta.titulo} · ${DIAS[modo].largo}`,
+    proximo
+      ? `Próximo: ${proximo.nombre} (${diffProximo === 0 ? "sale ahora" : `en ${formatDuracion(diffProximo)}`})`
+      : "Ya no quedan más salidas por hoy",
+    window.location.href,
+  ].join("\n");
+
   return (
     <div>
       <nav className="lineas-tabs" aria-label="Línea">
@@ -64,6 +75,8 @@ export default function Horarios() {
           <button type="button" onClick={() => elegir(automatico)}>Volver a automático</button>
         </div>
       )}
+
+      <BotonWhatsApp texto={textoWhatsApp} />
 
       {salidas.length === 0 ? (
         <p className="vacio">No hay horarios cargados para esta ruta en {DIAS[modo].largo.toLowerCase()}.</p>

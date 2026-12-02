@@ -1,19 +1,18 @@
-# React + Vite
+# Horarios Florida (React + Vite)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+    npm install
+    npm run dev      # desarrollo en http://localhost:5173
+    npm run build    # genera /dist para subir a Netlify
 
-Currently, two official plugins are available:
+## Dónde está cada cosa
+- `src/data/horarios.json`  los horarios (el mismo JSON de antes)
+- `src/data/rutas.js`       las rutas: agregar una línea nueva = agregar un objeto
+- `src/pages/Horarios.jsx`  la pantalla de horarios (reemplaza las 6 páginas HTML)
+- `src/context/ModoDia.jsx` el modo manual de feriados (se borra solo al día siguiente)
+- `public/_redirects`       para que Netlify abra cualquier URL de la app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
-
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## En vivo
+- `src/pages/EnVivo.jsx` + `src/components/MapaVivo.jsx`: mapa con Leaflet, se actualiza cada 15 s.
+- `src/data/lineasVivo.js`: palabras que se buscan en `recorrido_publico` para asignar la línea.
+- `/api/flota` pasa por un proxy (Vite en desarrollo, `public/_redirects` en Netlify) para evitar CORS.
+- Después de actualizar, correr `npm install` otra vez (se agregó `leaflet`).

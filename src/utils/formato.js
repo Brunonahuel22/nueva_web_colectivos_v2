@@ -11,3 +11,7 @@ export function formatParada(texto) {
     )
     .join(" ");
 }
+
+// Para comparar textos sin importar mayúsculas ni tildes
+export const normalizar = (texto) =>
+  texto.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
